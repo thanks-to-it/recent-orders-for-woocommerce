@@ -1,15 +1,15 @@
-# Copyright (C) 2025 Algoritmika Ltd
+# Copyright (C) 2026 Algoritmika Ltd
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Customer Recent Orders History for WooCommerce 2.0.0\n"
+"Project-Id-Version: Customer Recent Orders History for WooCommerce 2.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/recent-orders-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-06-10T14:51:14+00:00\n"
+"POT-Creation-Date: 2026-12-24T18:48:43+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: recent-orders-widget-for-woocommerce\n"
@@ -40,186 +40,186 @@ msgid "https://profiles.wordpress.org/algoritmika/"
 msgstr ""
 
 #. Translators: %s: Link.
-#: includes/class-alg-wc-recent-orders-core.php:151
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:103
+#: includes/class-alg-wc-recent-orders-core.php:191
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:119
 msgid "Hello %s"
 msgstr ""
 
-#: includes/class-alg-wc-recent-orders-core.php:163
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:163
+#: includes/class-alg-wc-recent-orders-core.php:205
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:185
 msgid "View more"
 msgstr ""
 
 #. Translators: %1$s: Hyperlink tag start, %2$s: Hyperlink tag end.
-#: includes/class-alg-wc-recent-orders-core.php:170
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:178
+#: includes/class-alg-wc-recent-orders-core.php:213
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:200
 msgid "Please %1$slog in%2$s to view your recent orders."
 msgstr ""
 
-#: includes/class-alg-wc-recent-orders-widget.php:26
+#: includes/class-alg-wc-recent-orders-widget.php:34
 msgid "Display customer's recent orders list."
 msgstr ""
 
-#: includes/class-alg-wc-recent-orders-widget.php:30
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:61
-#: includes/settings/class-alg-wc-recent-orders-settings.php:26
+#: includes/class-alg-wc-recent-orders-widget.php:38
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:72
+#: includes/settings/class-alg-wc-recent-orders-settings.php:33
 msgid "Recent Orders"
 msgstr ""
 
-#: includes/class-alg-wc-recent-orders-widget.php:72
+#: includes/class-alg-wc-recent-orders-widget.php:80
 msgid "Title"
 msgstr ""
 
 #. Translators: %s: Settings page link.
-#: includes/class-alg-wc-recent-orders-widget.php:153
+#: includes/class-alg-wc-recent-orders-widget.php:161
 msgid "Set options in %s."
 msgstr ""
 
-#: includes/class-alg-wc-recent-orders-widget.php:155
+#: includes/class-alg-wc-recent-orders-widget.php:163
 msgid "WooCommerce > Settings > Recent Orders"
 msgstr ""
 
-#: includes/class-alg-wc-recent-orders.php:172
+#: includes/class-alg-wc-recent-orders.php:175
 msgid "Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:25
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:33
 msgid "General"
 msgstr ""
 
 #. Translators: %s: Placeholder list.
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:38
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:50
 msgid "Available placeholders: %s."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:56
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:67
 msgid "Recent Orders Options"
 msgstr ""
 
 #. Translators: %1$s: Widget link, %2$s: Shortcode name.
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:60
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:71
 msgid "Recent orders can be outputted with the %1$s widget, or with the %2$s shortcode."
 msgstr ""
 
 #. Translators: %s: Attribute list.
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:66
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:77
 msgid "You can also optionally override the default option values with %s shortcode attributes."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:82
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:96
 msgid "Limit"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:83
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:97
 msgid "Number of recent orders to display."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:90
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:104
 msgid "Before"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:92
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:106
 msgid "Outputted before the recent orders results."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:93
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:113
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:134
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:153
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:172
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:107
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:129
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:152
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:173
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:194
 msgid "You can use shortcodes here."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:110
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:126
 msgid "Each order"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:112
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:128
 msgid "Outputted for each result, i.e., for each recent order."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:130
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:148
 msgid "Each order product"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:132
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:150
 msgid "Outputted for each order item, i.e., for each order product."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:133
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:151
 msgid "Duplicated products are skipped."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:150
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:170
 msgid "After"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:152
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:172
 msgid "Outputted after the recent orders results."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:169
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:191
 msgid "Guest"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:171
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:193
 msgid "Outputted for non-logged users."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:187
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:209
 msgid "Order date format"
 msgstr ""
 
 #. Translators: %s: Placeholder name.
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:191
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:213
 msgid "For the %s placeholder."
 msgstr ""
 
 #. Translators: %s: Page link.
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:196
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:218
 msgid "Check PHP %s function page for the available date formats."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:205
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:227
 msgid "Order statuses"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:206
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:228
 msgid "Leave empty to display all order statuses."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:219
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:241
 msgid "Advanced Options"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:224
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:246
 msgid "Transients"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:225
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:247
 msgid "Enable"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings-general.php:231
+#: includes/settings/class-alg-wc-recent-orders-settings-general.php:253
 msgid "Time until expiration in seconds"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings.php:47
+#: includes/settings/class-alg-wc-recent-orders-settings.php:54
 msgid "Reset Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings.php:52
+#: includes/settings/class-alg-wc-recent-orders-settings.php:59
 msgid "Reset section settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings.php:53
+#: includes/settings/class-alg-wc-recent-orders-settings.php:60
 msgid "Reset"
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings.php:54
+#: includes/settings/class-alg-wc-recent-orders-settings.php:61
 msgid "Check the box and save changes to reset."
 msgstr ""
 
-#: includes/settings/class-alg-wc-recent-orders-settings.php:98
+#: includes/settings/class-alg-wc-recent-orders-settings.php:105
 msgid "Your settings have been reset."
 msgstr ""
